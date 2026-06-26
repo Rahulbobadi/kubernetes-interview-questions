@@ -1,11 +1,5 @@
 # Kubernetes Interview Questions - Complete Guide
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.png" alt="Kubernetes Logo" width="300"/>
-</div>
-
-A comprehensive collection of **80 Kubernetes interview questions** with detailed answers, practical examples, and YAML configurations for DevOps and Site Reliability Engineering roles.
-
 ## Table of Contents
 
 - [Basic Concepts (8 Questions)](#basic-concepts)
@@ -45,28 +39,28 @@ Kubernetes is a container orchestration platform that automates deployment, scal
 │                           Kubernetes Cluster                                       │
 ├─────────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                     │
-│  ┌─────────────────────────────────────────────────────────────────────────────┐  │
-│  │                        Control Plane                                        │  │
-│  │                                                                             │  │
-│  │  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐       │  │
-│  │  │ API Server  │  │   etcd      │  │ Scheduler   │  │ Controller  │       │  │
-│  │  │             │  │             │  │             │  │  Manager    │       │  │
-│  │  └─────────────┘  └─────────────┘  └─────────────┘  └─────────────┘       │  │
-│  └─────────────────────────────────────────────────────────────────────────────┘  │
+│  ┌─────────────────────────────────────────────────────────────────────────────┐    │
+│  │                        Control Plane                                        │    │
+│  │                                                                             │    │
+│  │  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐         │    │
+│  │  │ API Server  │  │   etcd      │  │ Scheduler   │  │ Controller  │         │    │
+│  │  │             │  │             │  │             │  │  Manager    │         │    │
+│  │  └─────────────┘  └─────────────┘  └─────────────┘  └─────────────┘         │    │
+│  └─────────────────────────────────────────────────────────────────────────────┘    │
 │                                                                                     │
-│  ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐                │
-│  │     Node 1      │    │     Node 2      │    │     Node 3      │                │
-│  │                 │    │                 │    │                 │                │
-│  │ ┌─────────────┐ │    │ ┌─────────────┐ │    │ ┌─────────────┐ │                │
-│  │ │   kubelet   │ │    │ │   kubelet   │ │    │ │   kubelet   │ │                │
-│  │ │ kube-proxy  │ │    │ │ kube-proxy  │ │    │ │ kube-proxy  │ │                │
-│  │ │   runtime   │ │    │ │   runtime   │ │    │ │   runtime   │ │                │
-│  │ └─────────────┘ │    │ └─────────────┘ │    │ └─────────────┘ │                │
-│  │                 │    │                 │    │                 │                │
-│  │ ┌─────────────┐ │    │ ┌─────────────┐ │    │ ┌─────────────┐ │                │
-│  │ │    Pods     │ │    │ │    Pods     │ │    │ │    Pods     │ │                │
-│  │ └─────────────┘ │    │ └─────────────┘ │    │ └─────────────┘ │                │
-│  └─────────────────┘    └─────────────────┘    └─────────────────┘                │
+│  ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐                  │
+│  │     Node 1      │    │     Node 2      │    │     Node 3      │                  │
+│  │                 │    │                 │    │                 │                  │
+│  │ ┌─────────────┐ │    │ ┌─────────────┐ │    │ ┌─────────────┐ │                  │
+│  │ │   kubelet   │ │    │ │   kubelet   │ │    │ │   kubelet   │ │                  │
+│  │ │ kube-proxy  │ │    │ │ kube-proxy  │ │    │ │ kube-proxy  │ │                  │
+│  │ │   runtime   │ │    │ │   runtime   │ │    │ │   runtime   │ │                  │
+│  │ └─────────────┘ │    │ └─────────────┘ │    │ └─────────────┘ │                  │
+│  │                 │    │                 │    │                 │                  │
+│  │ ┌─────────────┐ │    │ ┌─────────────┐ │    │ ┌─────────────┐ │                  │
+│  │ │    Pods     │ │    │ │    Pods     │ │    │ │    Pods     │ │                  │
+│  │ └─────────────┘ │    │ └─────────────┘ │    │ └─────────────┘ │                  │
+│  └─────────────────┘    └─────────────────┘    └─────────────────┘                  │
 └─────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -83,7 +77,7 @@ Kubernetes follows a master-worker architecture with a control plane managing wo
 
 #### 1. API Server (kube-apiserver)
 - **Purpose**: Central management component, REST API endpoint
-- **Functions**: Authentication, authorization, validation, admission control
+- **Functions**: Authentication, authorization, validation, admission controls
 
 ```bash
 # Check API server status
